@@ -22,7 +22,7 @@
   },
   "home": {
     "suites": "套件",
-    "endpoints": "端点",
+    "endpoints": "服务",
     "showAverageResponseTime": "显示平均响应时间",
     "showMinMaxResponseTime": "显示最小/最大响应时间",
     "dashboardHeadingDefault": "监控仪表盘",
@@ -55,7 +55,7 @@
     "suitePassed": "套件通过",
     "suiteFailed": "套件失败",
     "timestamp": "时间戳",
-    "endpoints": "端点",
+    "endpoints": "服务",
     "passed": "通过",
     "totalDuration": "总时长",
     "responseTime": "响应时间",
@@ -71,7 +71,7 @@
     "executionAt": "于 {time} 执行",
     "status": "状态",
     "duration": "持续时间",
-    "endpoints": "端点",
+    "endpoints": "服务",
     "successRate": "成功率",
     "executionFlow": "执行流程",
     "suiteErrors": "套件错误",
@@ -103,12 +103,12 @@
     "periodResponseTimeAlt": "{period} 响应时间",
     "periodUptimeAlt": "{period} 可用性",
     "never": "从未",
-    "endpointIsUnhealthy": "端点不健康",
-    "endpointIsHealthy": "端点健康",
+    "endpointIsUnhealthy": "服务不健康",
+    "endpointIsHealthy": "服务健康",
     "monitoringStarted": "监控已开始",
-    "endpointBecameHealthy": "端点已变为健康",
-    "endpointWasUnhealthyFor": "端点不健康持续 {duration}",
-    "endpointBecameUnhealthy": "端点已变为不健康"
+    "endpointBecameHealthy": "服务已变为健康",
+    "endpointWasUnhealthyFor": "服务不健康持续 {duration}",
+    "endpointBecameUnhealthy": "服务已变为不健康"
   },
   "settings": {
     "language": "语言",
@@ -139,7 +139,7 @@
   },
   "stepDetailsModal": {
     "alwaysRun": "总会执行",
-    "alwaysRunDescription": "即使发生失败，该端点也会继续执行",
+    "alwaysRunDescription": "即使发生失败，该服务也会继续执行",
     "errorsTitle": "错误（{count}）",
     "timestamp": "时间戳",
     "response": "响应",
@@ -150,7 +150,7 @@
     "conditionResultsTitle": "条件结果（{count}）",
     "passed": "通过",
     "failed": "失败",
-    "endpointConfiguration": "端点配置",
+    "endpointConfiguration": "服务配置",
     "url": "URL：",
     "method": "方法：",
     "interval": "间隔：",
@@ -174,8 +174,8 @@
   "suiteCard": {
     "viewDetailsForSuite": "查看套件 {name} 详情",
     "successRateLabel": "成功率：",
-    "endpointLabel": "端点",
-    "endpointsLabel": "端点",
+    "endpointLabel": "服务",
+    "endpointsLabel": "服务",
     "averageSuffix": "平均"
   },
   "social": {
